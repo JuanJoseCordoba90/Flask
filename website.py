@@ -8,7 +8,7 @@ facts_list = ["Elon Musk afirma que las redes sociales están diseñadas para ma
               "Las redes sociales tienen aspectos positivos y negativos, y debemos ser conscientes de ambos cuando utilicemos estas plataformas",
               "El estudio de la dependencia tecnológica es una de las áreas más relevantes de la investigación científica moderna"]
 
-
+lanzamiento = ["cara", "cruz"]
 
 
 @app.route("/")
@@ -18,4 +18,10 @@ def hello_world():
 @app.route("/random_fact")
 def home():
     return f"<p>{random.choice(facts_list)}</p> <a href='/'>¡Vuelve a la página principal!</a>"
+@app.route("/secret")
+def coin():
+    return f"<p>{random.choice(lanzamiento)}</p> <a href='/'>¡No pierdas el rumbo de la principal!</a>"
+
+
 app.run(debug=True)
+
