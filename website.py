@@ -13,7 +13,7 @@ lanzamiento = ["cara", "cruz"]
 
 @app.route("/")
 def hello_world():
-    return "<h1> Hello word, in this web-site you can learn a couple of interesting facts about tecnology addiction  <li> <a href='/random_fact'>¡Ver un dato aleatorio!</a> </li>  <a href='/secret'>Secreto</a> <li/>"
+    return "<h1> Hello word, in this web-site you can learn a couple of interesting facts about tecnology addiction  <li> <a href='/random_fact'>¡Ver un dato aleatorio!</a> </li>  <a href='/secret'>Secreto</a>"
 
 
 @app.route("/random_fact")
